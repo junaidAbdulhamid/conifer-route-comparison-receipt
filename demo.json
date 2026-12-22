@@ -1,0 +1,15 @@
+{
+  "fixed": [
+    {"request_id": "title-01", "revision": "book-title-v1", "cost_microcents": 10, "valid": true},
+    {"request_id": "title-02", "revision": "book-title-v1", "cost_microcents": 10, "valid": true},
+    {"request_id": "title-03", "revision": "book-title-v1", "cost_microcents": 10, "valid": true},
+    {"request_id": "title-04", "revision": "book-title-v1", "cost_microcents": 10, "valid": true},
+    {"request_id": "title-05", "revision": "book-title-v1", "cost_microcents": 10, "valid": true}
+  ],
+  "routed": [
+    {"request_id": "title-01", "revision": "book-title-v1", "cost_microcents": 6, "valid": true},
+    {"request_id": "title-02", "revision": "book-title-v1", "cost_microcents": 6, "valid": false},
+    {"request_id": "title-03", "revision": "book-title-v1", "cost_microcents": 6, "valid": false},
+    {"request_id": "title-05", "revision": "book-title-v2", "cost_microcents": 6, "valid": true}
+  ]
+}
